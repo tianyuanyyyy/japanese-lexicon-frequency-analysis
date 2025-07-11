@@ -1,0 +1,11 @@
+.DS_Store
+
+# Local raw data and legacy workspace folders (not tracked)
+data/*
+!data/README.md
+数据准备：关于频率和数量/
+数据准备：历时与同义词/
+
+# Notebook checkpoints and editor artifacts
+.ipynb_checkpoints/
+*.swp
