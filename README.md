@@ -23,9 +23,6 @@ Overall frequency change across word types.
 ![Frequency share change](outputs/frequency-share-change.png)
 Change in frequency composition over time.
 
-![Loanwords vs. Chinese-origin words (log-log)](outputs/loanword-vs-chinese-loglog.png)
-Concept-level usage comparison on a log-log scale.
-
 ![Loanwords vs. Chinese-origin ratio](outputs/loanword-vs-chinese-ratio.png)
 Distribution of frequency ratios between loanwords and Chinese-origin words.
 

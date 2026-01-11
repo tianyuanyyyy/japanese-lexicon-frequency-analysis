@@ -23,9 +23,6 @@
 ![词频占比变化](outputs/frequency-share-change.png)
 词频构成随时间的变化。
 
-![外来词 vs 汉源词（Log–Log）](outputs/loanword-vs-chinese-loglog.png)
-概念层面的用量对比（对数坐标）。
-
 ![外来词 vs 汉源词频率比](outputs/loanword-vs-chinese-ratio.png)
 外来词与汉源词词频比的分布。
 
